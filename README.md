@@ -5,7 +5,7 @@
 
 ## Скачать
 
-Готовые сборки: **[Releases](https://github.com/IsswaGG/iskra-launcher/releases)** — установщик для Windows (Искра-Установка.zip) и архив для Linux (Iskra-linux.tar.gz).
+Готовые сборки: **[Releases](https://github.com/IsswaGG/iskra-launcher/releases)** — установщик для Windows (Iskra-Setup.zip) и архив для Linux (Iskra-linux.tar.gz).
 
 ![Играть](docs/release/snow.png)
 
