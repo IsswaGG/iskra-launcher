@@ -3,6 +3,10 @@
 Лаунчер для Windows с локальными (offline) аккаунтами: установка версий Minecraft,
 модовых загрузчиков, сборок и модов — без логина в Mojang.
 
+## Скачать
+
+Готовые сборки: **[Releases](https://github.com/IsswaGG/iskra-launcher/releases)** — установщик для Windows (Искра-Установка.zip) и архив для Linux (Iskra-linux.tar.gz).
+
 ![Играть](docs/release/snow.png)
 
 ## Сначала важное — про лицензию
