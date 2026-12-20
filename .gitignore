@@ -1,0 +1,23 @@
+﻿__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+installer/payload/
+installer/dist/
+installer/out/
+installer/sfx/stage/
+data/
+*.log
+
+# личные данные и локальные сборки
+config.json
+config.json.broken
+backup/
+installer/linux/app/
+docs/screens/
+docs/seasons_clean/
+*.log
+_*
+docs/mockups/
+

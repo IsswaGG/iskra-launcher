@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Искра
+Name[en]=Iskra
+Comment=Лаунчер Minecraft
+Comment[en]=Minecraft launcher
+Exec=python3 __APP__/Iskra.py
+Path=__APP__
+Icon=__ICON__
+Terminal=false
+Categories=Game;
+Keywords=minecraft;launcher;iskra;
+StartupWMClass=iskra
